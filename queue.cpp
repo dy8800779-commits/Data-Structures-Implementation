@@ -52,7 +52,7 @@ public:
     }
 
     // Show first element
-    void peek() {
+    void getFront() {
 
         if (front == -1) {
             cout << "Queue is empty!" << endl;
@@ -90,7 +90,7 @@ int main() {
 
     q.display();
 
-    q.peek();
+    q.getFront();
 
     q.dequeue();
 
