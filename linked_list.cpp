@@ -122,9 +122,14 @@ int main() {
 
     searchNode(head, 30);
 
-    searchNode(head, 50);
+deleteNode(head, 20);
 
-    deleteList(head);
+cout << "After deletion: ";
+display(head);
+
+searchNode(head, 20);
+
+deleteList(head);
 
     return 0;
 }
