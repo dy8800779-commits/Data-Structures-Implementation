@@ -1,0 +1,21 @@
+
+DATA STRUCTURES IMPLEMENTATION IN C++
+
+1. BINARY SEARCH TREE (BST)
+
+Sample Output:
+
+BST: 20 30 40 50 60 70 80
+40 found!
+After deletion: 20 40 50 60 70 80
+
+Explanation:
+
+1. Inserted seven elements into the BST.
+2. Displayed elements using Inorder Traversal.
+3. Searched for element 40.
+4. Deleted element 30.
+5. Displayed the updated BST.
+
+Result:
+All BST operations executed successfully.
